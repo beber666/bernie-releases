@@ -1,23 +1,5 @@
 Package: bernie
 Architecture: arm64
-Version: 2.0.31
-Priority: optional
-Section: graphics
-Maintainer: Websolutis
-Installed-Size: 56240
-Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/b/bernie/Bernie_2.0.31_arm64.deb
-Size: 29846604
-MD5sum: 46dd9deb2678e3e20cca58d9f3a95944
-SHA1: 3b11137bfa00ad4b5a00f75ae242a63566323859
-SHA256: f3253633173e3ed3ab99b78492f397bf4fe676adfd0f68297f0cb054ff1930fc
-SHA512: 8e3be1e836c415f0aacf09f674c04896c0958273324fe40ced0887517632d45124e34301b9c44844c0a680caf24f92337b13bf2dbc840d71015ffb45e71e1d45
-Homepage: https://bernie.websolutis.com/
-Description: Prepare and run laser engraving and cutting jobs
- Bernie prepares and runs your laser engraving and cutting jobs: a complete vector editor, photo engraving, color layers, material tests, preview and estimated time, and control of GRBL, grblHAL, FluidNC, Marlin and Smoothieware lasers over USB or the network. Free, with no account, no subscription and no ads.
-
-Package: bernie
-Architecture: arm64
 Version: 2.0.32
 Priority: optional
 Section: graphics
@@ -48,6 +30,24 @@ MD5sum: f4c8ae7e6ebad2bf73e623c41444cc02
 SHA1: 74f6cec66cb71bc31997964e995605ae286cd979
 SHA256: 00265ef19d391b1e4cd785d53968b37fc6ea46f66b893843fe9ba8f20b08d0e3
 SHA512: b61cfca930b921389b37df51c5a0ac75a497e98bdc73826b6cfad1fa426b3547cf0a6e69edbf5d7fe09d9c3c59980942cd29b554f229de4cee2e28058a1f571f
+Homepage: https://bernie.websolutis.com/
+Description: Prepare and run laser engraving and cutting jobs
+ Bernie prepares and runs your laser engraving and cutting jobs: a complete vector editor, photo engraving, color layers, material tests, preview and estimated time, and control of GRBL, grblHAL, FluidNC, Marlin and Smoothieware lasers over USB or the network. Free, with no account, no subscription and no ads.
+
+Package: bernie
+Architecture: arm64
+Version: 2.0.34
+Priority: optional
+Section: graphics
+Maintainer: Websolutis
+Installed-Size: 56361
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/b/bernie/Bernie_2.0.34_arm64.deb
+Size: 29932070
+MD5sum: a1da6c8d2f3c6c6dc23b7a3c7d33c42d
+SHA1: e9a27deaac6855e4fb693dbbaf2e42a94194cea7
+SHA256: 3e2ceaa286174f4da7d935574c8b3e63a14e00cffc46575431c9e4b62b9f206d
+SHA512: 03908ab3e5c9c65d34622f6c6e4e5770d72f5801f3f72e710e94c0a486932d99429ebd2893b01c052c079b2defbfc5b062f48842c1c5642c11fcdd52d1aaf357
 Homepage: https://bernie.websolutis.com/
 Description: Prepare and run laser engraving and cutting jobs
  Bernie prepares and runs your laser engraving and cutting jobs: a complete vector editor, photo engraving, color layers, material tests, preview and estimated time, and control of GRBL, grblHAL, FluidNC, Marlin and Smoothieware lasers over USB or the network. Free, with no account, no subscription and no ads.
